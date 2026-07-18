@@ -1,0 +1,27 @@
+# Core numerical / data
+numpy
+pandas
+scipy
+pyarrow
+
+# Data sourcing
+yfinance
+pandas_datareader
+
+# Statistics / ML
+scikit-learn
+statsmodels
+arch
+
+# Optimisation
+cvxpy
+
+# Alpha model (MLP with dropout)
+torch
+
+# Plotting (notebooks)
+matplotlib
+seaborn
+
+# Testing
+pytest
